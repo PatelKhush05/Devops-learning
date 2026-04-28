@@ -1,6 +1,6 @@
-# DevOps Learning Repository
+# Docker Learning Repository
 
-This repository contains hands-on work completed while learning core DevOps concepts, including containerization, cloud usage, and basic application deployment.
+This repository contains hands-on work completed while learning core Docker concepts, including containerization, cloud usage, and basic application deployment.
 
 ---
 
